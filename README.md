@@ -2,10 +2,6 @@
 
 **Turn raw logs into prioritised incidents.** SOC Sentinel is a dependency-free Python toolkit that detects attacker behaviour across authentication, process, DNS, web, file and network telemetry, maps every alert to MITRE ATT&CK, and correlates related alerts into scored incidents with a kill-chain view and response guidance.
 
-![CI](../../actions/workflows/ci.yml/badge.svg)
-
-> Add a screenshot of `out/report.html` here: `![report](docs/report.png)`
-
 ## Why this project
 
 A SOC analyst does not need 400 alerts. They need to know that *one workstation* went from a macro-enabled document to credential theft to domain-wide encryption in 35 minutes. This project demonstrates the full detection-engineering loop:
@@ -41,9 +37,7 @@ Analyse your own data (one JSON object per line, see schema below):
 python -m sentinel analyze my_events.jsonl --out out
 ```
 
-## The demo scenarios
-
-The generator produces about 1,100 benign events plus four staged campaigns (synthetic hosts, RFC 5737 IP ranges):
+## The scenarios
 
 | Incident | Story |
 |---|---|
